@@ -161,7 +161,7 @@ export const IphoneGallery: React.FC<IphoneGalleryProps> = ({
         </div>
 
         {/* Instagram Follow Button */}
-        <div className="flex items-center space-x-3 shrink-0">
+        <div className="flex items-center shrink-0">
           <a
             href={studioInfo.instagramIphone || 'https://www.instagram.com/yeobaek_iphone_iksan/'}
             target="_blank"
@@ -171,43 +171,7 @@ export const IphoneGallery: React.FC<IphoneGalleryProps> = ({
             <Instagram className="w-4 h-4 text-rose-500 group-hover:text-white transition-colors" />
             <span className="font-semibold">@yeobaek_iphone_iksan</span>
           </a>
-
-          {/* Add iPhone Photo Button */}
-          <button
-            onClick={() => setIsAddPhotoOpen(true)}
-            className="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-serif-kr flex items-center space-x-1.5 transition-colors shadow-xs"
-          >
-            <Plus className="w-4 h-4" />
-            <span>아이폰 사진 추가하기</span>
-          </button>
         </div>
-      </div>
-
-      {/* Category Tabs */}
-      <div className="flex flex-wrap justify-center gap-2">
-        {categories.map((cat) => {
-          const isSelected = selectedCategory === cat.key;
-          return (
-            <button
-              key={cat.key}
-              onClick={() => setSelectedCategory(cat.key)}
-              className={`px-4 py-2 rounded-full text-xs font-serif-kr transition-all duration-300 flex items-center space-x-1.5 ${
-                isSelected
-                  ? 'bg-rose-600 text-white font-semibold shadow-md scale-105'
-                  : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200'
-              }`}
-            >
-              <span>{cat.label}</span>
-              <span className={`text-[10px] opacity-70 font-mono`}>
-                (
-                {cat.key === 'ALL'
-                  ? items.length
-                  : items.filter((i) => i.category === cat.key).length}
-                )
-              </span>
-            </button>
-          );
-        })}
       </div>
 
       {/* iPhone Snapshot Grid (9:16 Vertical Aspect Ratio Feel) */}

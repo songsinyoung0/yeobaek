@@ -76,7 +76,7 @@ const DEFAULT_STUDIO_INFO: StudioInfo = {
   kakaoLink: 'https://pf.kakao.com/_AxdWxgn',
 };
 
-const STORAGE_KEY = 'yeobaek_site_content_v65';
+const STORAGE_KEY = 'yeobaek_site_content_v66';
 const INQUIRIES_STORAGE_KEY = 'yeobaek_inquiries_v1';
 
 interface ContentContextType {
@@ -118,7 +118,7 @@ const syncGalleryOrder = (items: GalleryItem[]): GalleryItem[] => {
 };
 
 const syncIphoneGalleryItems = (items?: GalleryItem[]): GalleryItem[] => {
-  if (!items || items.length === 0 || (items[0] && items[0].imageUrl && items[0].imageUrl.includes('sinbudaegisil-6')) || (items[0] && items[0].description)) {
+  if (!items || items.length < IPHONE_GALLERY_ITEMS.length || (items[0] && items[0].imageUrl && items[0].imageUrl.includes('sinbudaegisil-6')) || (items[0] && items[0].description)) {
     return IPHONE_GALLERY_ITEMS;
   }
   return items;
