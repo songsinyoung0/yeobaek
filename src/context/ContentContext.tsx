@@ -76,7 +76,7 @@ const DEFAULT_STUDIO_INFO: StudioInfo = {
   kakaoLink: 'https://pf.kakao.com/_AxdWxgn',
 };
 
-const STORAGE_KEY = 'yeobaek_site_content_v71';
+const STORAGE_KEY = 'yeobaek_site_content_v74';
 const INQUIRIES_STORAGE_KEY = 'yeobaek_inquiries_v1';
 
 interface ContentContextType {
