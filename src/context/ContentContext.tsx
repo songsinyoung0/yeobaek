@@ -76,7 +76,7 @@ const DEFAULT_STUDIO_INFO: StudioInfo = {
   kakaoLink: 'https://pf.kakao.com/_AxdWxgn',
 };
 
-const STORAGE_KEY = 'yeobaek_site_content_v66';
+const STORAGE_KEY = 'yeobaek_site_content_v71';
 const INQUIRIES_STORAGE_KEY = 'yeobaek_inquiries_v1';
 
 interface ContentContextType {
@@ -113,7 +113,7 @@ interface ContentContextType {
 }
 
 const syncGalleryOrder = (items: GalleryItem[]): GalleryItem[] => {
-  if (!items || items.length === 0) return GALLERY_ITEMS;
+  if (!items || items.length < GALLERY_ITEMS.length) return GALLERY_ITEMS;
   return items;
 };
 
@@ -149,7 +149,10 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
         );
         const validPackages = hasLegacyPackages ? PACKAGES : loadedPackages;
 
-        const rawSlides: HeroSlide[] = parsed.heroSlides || HERO_SLIDES;
+        const rawSlides: HeroSlide[] =
+          parsed.heroSlides && parsed.heroSlides.length >= HERO_SLIDES.length
+            ? parsed.heroSlides
+            : HERO_SLIDES;
         const normalizedSlides = rawSlides.map((slide, idx) => {
           const defaultSlide = HERO_SLIDES[idx] || HERO_SLIDES[0];
           if (!slide.imageUrl || slide.imageUrl.includes('photo-1544078751-58fee2d8a03b')) {
@@ -216,7 +219,10 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
         );
         const validPackages = hasLegacyPackages ? PACKAGES : loadedPackages;
 
-        const rawAsyncSlides: HeroSlide[] = asyncData.heroSlides || HERO_SLIDES;
+        const rawAsyncSlides: HeroSlide[] =
+          asyncData.heroSlides && asyncData.heroSlides.length >= HERO_SLIDES.length
+            ? asyncData.heroSlides
+            : HERO_SLIDES;
         const normalizedAsyncSlides = rawAsyncSlides.map((slide, idx) => {
           if (!slide.imageUrl) {
             const defaultSlide = HERO_SLIDES[idx] || HERO_SLIDES[0];

@@ -5,6 +5,9 @@ import { QuickEditPhotoModal } from './AdminEditorModal';
 import { EditableText } from './EditableText';
 
 const DEFAULT_SLIDE_IMAGES = [
+  'https://i.postimg.cc/nLQyC8Pn/hugiibenteu-10.jpg',
+  'https://i.postimg.cc/K84Sh37s/hugiibenteu-5.jpg',
+  'https://i.postimg.cc/XvyRpMz7/hugiibenteu-8.jpg',
   'https://i.postimg.cc/qqPJBy3n/mein-1.jpg',
   'https://i.postimg.cc/1XkmRwqG/mein-2.jpg',
   'https://i.postimg.cc/zvszDKgP/mein-3.jpg',
