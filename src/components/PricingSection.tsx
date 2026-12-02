@@ -413,7 +413,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onSelectPackage 
               </div>
             </div>
 
-            {/* 3. 이벤트 혜택 (후기 & 짝꿍) */}
+            {/* 3. 이벤트 혜택 (후기, 홍보동의, 일요일 예식 & 짝꿍) */}
             <div className="space-y-3 bg-[#F5F3EF]/60 p-5 rounded-xl border border-black/5">
               <h4 className="font-serif-kr text-sm font-semibold text-[#1A1A1A] flex items-center space-x-2 border-b border-black/10 pb-2">
                 <HeartHandshake className="w-4 h-4 text-[#A68F7E]" />
@@ -422,12 +422,30 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onSelectPackage 
               <div className="space-y-3 text-xs text-[#444444] font-light">
                 <div className="bg-white p-3 rounded-lg border border-black/5">
                   <span className="font-semibold text-[#1A1A1A] block mb-1">
-                    🎉 후기 이벤트 참여시 5만원 페이백
+                    🎉 후기 이벤트 참여시 2만원 할인
                   </span>
                   <ul className="list-disc list-inside space-y-0.5 text-[11px] text-[#666666]">
                     <li>식후 5일 이내 10매 베스트컷 전송</li>
                     <li>블로그 or 인스타그램 게시물 작성 후 태그!</li>
                   </ul>
+                </div>
+
+                <div className="bg-white p-3 rounded-lg border border-black/5">
+                  <span className="font-semibold text-[#1A1A1A] block mb-1">
+                    📸 홍보동의 이벤트 참여시 3만원 할인
+                  </span>
+                  <p className="text-[11px] text-[#666666]">
+                    스튜디오 SNS 및 포트폴리오 홍보 활용 동의시 할인 적용
+                  </p>
+                </div>
+
+                <div className="bg-white p-3 rounded-lg border border-black/5">
+                  <span className="font-semibold text-[#1A1A1A] block mb-1">
+                    ☀️ 일요일 예식 3만원 할인
+                  </span>
+                  <p className="text-[11px] text-[#666666]">
+                    일요일 예식 진행 고객 대상 할인 적용
+                  </p>
                 </div>
 
                 <div className="bg-white p-3 rounded-lg border border-black/5">
